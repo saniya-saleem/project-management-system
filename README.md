@@ -2,13 +2,13 @@
 
 A Full Stack Project Management application built with FastAPI (Backend) and Next.js (Frontend).
 
-## 🏗 Architecture
+
 This project follows a decoupled client-server architecture:
 - **Backend (FastAPI):** A robust, asynchronous Python web framework providing RESTful APIs. It uses SQLAlchemy for ORM, Alembic for database migrations, and JWT for secure stateless authentication.
 - **Frontend (Next.js):** A modern React framework for building fast, SEO-friendly user interfaces. It uses TailwindCSS for responsive and beautiful styling, and Axios for API communication.
 - **Database (PostgreSQL):** A powerful open-source relational database to store users, projects, and tasks reliably.
 
-## ⚙️ Environment Variables
+
 Create a `.env` file in the `backend` folder and set the following values, or copy from `.env.example`:
 
 ```env
@@ -16,7 +16,7 @@ DATABASE_URL=postgresql://postgres:password@localhost:5432/project_management_db
 SECRET_KEY=your_super_secret_key
 ```
 
-## 📊 Entity-Relationship (ER) Diagram
+
 
 ```mermaid
 erDiagram
@@ -48,7 +48,7 @@ erDiagram
     PROJECTS ||--o{ TASKS : "contains"
 ```
 
-## 🚀 Setup Instructions
+##  Setup Instructions
 
 ### 1. Backend Setup
 1. Open a terminal and navigate to the `backend` directory.
@@ -93,5 +93,5 @@ erDiagram
    ```
    *The application will be available at `http://localhost:3000`.*
 
-## 📖 API Documentation
+## API Documentation
 Once the backend is running, you can view the automatically generated Swagger API documentation by navigating to [http://localhost:8000/docs](http://localhost:8000/docs).
